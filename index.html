@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f1e8" />
+    <meta
+      name="description"
+      content="Thoughtfully sourced nuts, sun-dried fruit and considered gifts. Discover the finest harvests at Noura Harvest House."
+    />
+    <title>Noura — A more thoughtful kind of harvest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement">
+      A little something, on us. Complimentary delivery on orders over ₹6,960.
+    </div>
+
+    <header class="site-header" id="site-header">
+      <a class="wordmark" href="#home" aria-label="Noura home">noura<span>®</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#collection">The collection</a>
+        <a href="#story">Our story</a>
+        <a href="#quality">Our standards</a>
+        <a href="#gifts">Gifting</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-trigger" aria-label="Search products" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <span class="theme-label">Dark theme</span>
+        </button>
+        <button class="cart-trigger" aria-label="Open shopping bag">
+          <span class="bag-label">Bag</span><span class="cart-count" aria-live="polite">0</span>
+        </button>
+        <button class="icon-button menu-trigger" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-label="Noura Harvest House">
+        <video
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="https://images.unsplash.com/photo-1608797178974-15b35a64ede9?auto=format&fit=crop&w=2400&q=88"
+          aria-hidden="true"
+        >
+          <source src="/assets/videos/V1.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-rule"></span> A harvest worth slowing down for</p>
+          <h1>Good things<br />grow <em>closer</em><br />to nature.</h1>
+          <p class="hero-copy">The world’s finest nuts and sun-dried fruits, gathered with care and made for sharing.</p>
+          <div class="hero-buttons">
+            <a class="button button-light" href="#collection">Explore the collection <span aria-hidden="true">↗</span></a>
+            <a class="text-link text-link-light" href="#products">Shop Now <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <div class="hero-caption"><span class="caption-line"></span><span>From orchard to table, with nothing in between.</span></div>
+        </div>
+        <a class="scroll-cue" href="#collection"><span></span> Scroll to discover</a>
+      </section>
+
+      <section class="intro section-pad">
+        <div class="intro-mark" aria-hidden="true">✳</div>
+        <p>Not just a snack.<br /><span>A small return to what’s real.</span></p>
+        <span class="intro-side-note">GOODNESS, IN ITS OWN TIME</span>
+      </section>
+
+      <section class="collections section-pad" id="collection">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule"></span> A considered collection</p>
+            <h2>Find your <em>favourite.</em></h2>
+          </div>
+          <p class="heading-aside">Nuts, sun-dried fruit and gifts,<br />thoughtfully chosen for sharing.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-tile reveal" href="#products" data-category-link="almonds">
+            <img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=640&q=82" alt="Golden almonds in their shells" loading="lazy" />
+            <span class="category-index">01</span><span class="category-name">Almonds <span>↗</span></span>
+          </a>
+          <a class="category-tile reveal" href="#products" data-category-link="pistachios">
+            <img src="https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?auto=format&fit=crop&w=640&q=82" alt="Fresh pistachios" loading="lazy" />
+            <span class="category-index">02</span><span class="category-name">Pistachios <span>↗</span></span>
+          </a>
+          <a class="category-tile reveal" href="#products" data-category-link="dates">
+            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=640&q=82" alt="Glossy dates, picked at peak ripeness" loading="lazy" />
+            <span class="category-index">03</span><span class="category-name">Dates <span>↗</span></span>
+          </a>
+          <a class="category-tile reveal" href="#products" data-category-link="gift boxes">
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=640&q=82" alt="Thoughtfully wrapped gift box" loading="lazy" />
+            <span class="category-index">04</span><span class="category-name">Gift boxes <span>↗</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="bestsellers section-pad" id="products">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule"></span> The ones you come back to</p>
+            <h2>Well <em>loved.</em></h2>
+          </div>
+          <a class="text-link" href="#products">Shop all  <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter products by category">
+            <button class="filter-chip is-selected" data-filter="all" aria-pressed="true">Everything</button>
+            <button class="filter-chip" data-filter="nuts" aria-pressed="false">Nuts</button>
+            <button class="filter-chip" data-filter="fruit" aria-pressed="false">Dried fruit</button>
+            <button class="filter-chip" data-filter="gifts" aria-pressed="false">Gift boxes</button>
+          </div>
+          <p class="product-result-count" aria-live="polite"></p>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="promise section-pad" id="quality">
+        <div class="promise-image reveal">
+          <img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=1300&q=88" alt="Golden almonds in their shells" loading="lazy" />
+          <div class="image-stamp"><span>ROOTED IN<br />GOODNESS</span><span class="stamp-star">✳</span></div>
+        </div>
+        <div class="promise-copy reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-rule"></span> The Noura difference</p>
+          <h2>A better kind<br /><em>of harvest.</em></h2>
+          <p>Carefully chosen nuts and sun-dried fruit, brought together for the simple pleasure of sharing something good.</p>
+          <a class="button button-outline-light" href="#story">Discover our story <span aria-hidden="true">↗</span></a>
+          <div class="promise-footnote">THOUGHTFULLY SOURCED&nbsp;&nbsp; · &nbsp;&nbsp;MADE FOR SHARING</div>
+        </div>
+      </section>
+
+      <section class="values section-pad">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span class="eyebrow-rule"></span> The way we see it</p><h2>Good, from <em>the ground up.</em></h2></div>
+        </div>
+        <div class="value-grid">
+          <article class="value-card reveal"><span class="value-number">01 / SOURCED WITH INTENTION</span><span class="value-icon" aria-hidden="true">⌁</span><h3>Good roots<br />make good fruit.</h3><p>We work with growers who know their land, respect the seasons and care about what they put into the world.</p></article>
+          <article class="value-card reveal"><span class="value-number">02 / LEFT AS NATURE MADE IT</span><span class="value-icon" aria-hidden="true">✳</span><h3>Nothing to add.<br />Nothing to hide.</h3><p>No shortcuts, no unnecessary extras. Just beautifully simple ingredients at their natural best.</p></article>
+          <article class="value-card reveal"><span class="value-number">03 / BETTER BY DESIGN</span><span class="value-icon" aria-hidden="true">⤴</span><h3>Considered, down<br />to the last detail.</h3><p>From thoughtful packaging to more mindful sourcing, little choices can make a world of difference.</p></article>
+        </div>
+      </section>
+
+      <section class="story section-pad" id="story">
+        <div class="story-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> From nature, with care</p>
+          <h2>A slower kind<br />of <em>good.</em></h2>
+          <p class="story-body">The best things are rarely rushed. Our growers know that. From sun-warmed orchards to your kitchen table, each harvest is given the time and care it deserves.</p>
+          <a class="text-link" href="#quality">A little more about us <span aria-hidden="true">→</span></a>
+          <span class="story-signoff">Grown with intention. Shared with love.</span>
+        </div>
+        <div class="story-image reveal">
+          <div class="story-slides" aria-label="Our story photos">
+            <div class="story-slide is-active" aria-hidden="false">
+              <img src="https://images.unsplash.com/photo-1608797178974-15b35a64ede9?auto=format&fit=crop&w=1300&q=88" alt="Bowl of sun-roasted almonds" loading="lazy" />
+            </div>
+            <div class="story-slide" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?auto=format&fit=crop&w=1300&q=88" alt="Pistachios ready to share" loading="lazy" />
+            </div>
+            <div class="story-slide" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=1300&q=88" alt="A table set with fresh ingredients" loading="lazy" />
+            </div>
+          </div>
+          <div class="story-controls" role="group" aria-label="Our story photo controls">
+            <span class="story-slide-count"><span id="story-slide-current">01</span> / 03</span>
+            <button class="story-arrow story-prev" type="button" aria-label="Previous story photo">←</button>
+            <button class="story-arrow story-next" type="button" aria-label="Next story photo">→</button>
+          </div>
+          <span class="image-caption">A little patience makes all the difference.</span>
+        </div>
+      </section>
+
+      <section class="trade-principle section-pad" aria-labelledby="trade-principle-title">
+        <div class="trade-principle-inner reveal">
+          <div class="trade-principle-intro">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> A principle we hold close</p>
+            <h2 id="trade-principle-title">Honest trade.<br /><em>Always.</em></h2>
+            <p>A reminder to deal fairly, speak truthfully, and treat every exchange with care.</p>
+          </div>
+          <figure class="trade-quote">
+            <span class="trade-quote-mark" aria-hidden="true">“</span>
+            <blockquote>
+              The merchants will be raised on the Day of Resurrection as immoral people, apart from those who fear Allah and act righteously and speak the truth.
+            </blockquote>
+            <figcaption class="trade-quote-source">
+              <span>Hadith</span>
+              <cite>Sunan Ibn Majah 2146 · Jami’ at-Tirmidhi 1210</cite>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="gifting section-pad" id="gifts">
+        <div class="gift-video-collection reveal">
+          <div class="gift-image">
+            <video
+              class="gift-video"
+              muted
+              loop
+              playsinline
+              preload="none"
+              poster="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=85"
+              aria-label="Gift video: almonds going into a jar"
+            ></video>
+            <span class="gift-image-note">A LITTLE GOODNESS TO SHARE</span>
+          </div>
+          <div class="gift-video-controls" role="group" aria-label="Gift videos">
+            <span class="gift-video-title">Almonds in a jar</span>
+            <span class="gift-video-count"><span id="gift-video-current">01</span> / 02</span>
+            <button class="gift-video-arrow gift-video-prev" type="button" aria-label="Previous gift video">←</button>
+            <button class="gift-video-arrow gift-video-next" type="button" aria-label="Next gift video">→</button>
+          </div>
+        </div>
+        <div class="gift-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> For all the lovely reasons</p>
+          <h2>Good things<br />are better <em>shared.</em></h2>
+          <p>A thoughtful selection of our favourite nuts and sun-dried fruit, wrapped to make any table feel a little more special.</p>
+          <a class="button button-dark" href="#products" data-category-link="gift boxes">Explore our gift boxes <span aria-hidden="true">↗</span></a>
+          <span class="gift-note">Wrapped by hand. Sent with care.</span>
+        </div>
+      </section>
+
+      <section class="social section-pad">
+        <div class="social-heading reveal">
+          <div><p class="eyebrow"><span class="eyebrow-rule"></span> A little inspiration, now and then</p><h2>Meet us at <em>the table.</em></h2></div>
+          <a class="social-handle" href="https://www.instagram.com/" target="_blank" rel="noreferrer">@nouraharvest <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="social-grid">
+          <a class="social-photo reveal" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Visit Noura on Instagram"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=82" alt="A colorful, nourishing dish made for sharing" loading="lazy" /><span>↗</span></a>
+          <a class="social-photo reveal" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Visit Noura on Instagram"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=82" alt="Fresh ingredients arranged for a wholesome meal" loading="lazy" /><span>↗</span></a>
+          <a class="social-photo reveal" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Visit Noura on Instagram"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=82" alt="A fresh bowl with vibrant seasonal produce" loading="lazy" /><span>↗</span></a>
+          <a class="social-photo reveal" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Visit Noura on Instagram"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=700&q=82" alt="A bright collection of fresh market ingredients" loading="lazy" /><span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="connect section-pad" aria-labelledby="connect-title">
+        <div class="connect-heading reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-rule"></span> A little more Noura</p>
+          <h2 id="connect-title">Let’s stay <em>connected.</em></h2>
+          <p>Follow along for harvest notes, kitchen inspiration and moments worth sharing.</p>
+        </div>
+        <div class="connect-grid">
+          <article class="connect-card reveal">
+            <span class="connect-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="17.5" cy="6.5" r=".75"/></svg>
+            </span>
+            <span class="connect-card-copy"><strong>Instagram</strong><span>Fresh moments from Noura</span></span>
+            <span class="connect-status">LINK COMING SOON</span>
+          </article>
+          <article class="connect-card reveal">
+            <span class="connect-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path class="icon-facebook" d="M14.4 8.5H17V5h-3.1C10.8 5 9 6.9 9 10v2.2H6.5v3.4H9V22h4v-6.4h3.1l.5-3.4H13v-2c0-1.1.4-1.7 1.4-1.7Z"/></svg>
+            </span>
+            <span class="connect-card-copy"><strong>Facebook</strong><span>News from our community</span></span>
+            <span class="connect-status">LINK COMING SOON</span>
+          </article>
+          <article class="connect-card reveal">
+            <span class="connect-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path class="icon-play" d="m10 9 5 3-5 3Z"/></svg>
+            </span>
+            <span class="connect-card-copy"><strong>YouTube</strong><span>Recipes, stories and more</span></span>
+            <span class="connect-status">LINK COMING SOON</span>
+          </article>
+          <article class="connect-card reveal">
+            <span class="connect-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20.2 11.7a8.1 8.1 0 0 1-12 7.1L3 20l1.2-5a8.1 8.1 0 1 1 16-3.3Z"/><path d="M8.8 8.2c.2-.4.4-.4.7-.4h.4c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.5.6c-.2.2-.2.4 0 .6.4.7 1 1.3 1.7 1.7.2.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1.1.7-1.8.6-.8-.1-1.9-.5-3.1-1.5-1.4-1.2-2.3-2.7-2.5-3.5-.2-.8 0-1.5.4-2Z"/></svg>
+            </span>
+            <span class="connect-card-copy"><strong>WhatsApp</strong><span>Chat with us directly</span></span>
+            <span class="connect-status">LINK COMING SOON</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="wordmark footer-wordmark" href="#home">noura<span>®</span></a><p>A more thoughtful<br />kind of harvest.</p></div>
+        <div class="footer-column"><span class="footer-heading">EXPLORE</span><a href="#collection">The collection</a><a href="#story">Our story</a><a href="#quality">Our standards</a><a href="#gifts">Thoughtful gifting</a></div>
+        <div class="footer-column"><span class="footer-heading">A HAND, ALWAYS</span><a href="mailto:hello@nouraharvest.com">Get in touch</a><a href="mailto:hello@nouraharvest.com?subject=Frequently%20asked%20question">Common questions</a><a href="mailto:hello@nouraharvest.com?subject=Order%20support">Shipping & returns</a></div>
+        <div class="footer-note"><span class="footer-heading">A SMALL REMINDER</span><p>Good things take time.<br />So take a little.</p><span class="footer-spark">✳</span></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 NOURA HARVEST HOUSE</span><span>GROWN WITH INTENTION&nbsp; · &nbsp;SHARED WITH LOVE</span><a href="#home">BACK TO TOP ↑</a></div>
+    </footer>
+
+    <div class="search-panel" aria-hidden="true">
+      <div class="search-panel-inner">
+        <label for="site-search">What sounds good?</label>
+        <div class="search-input-wrap"><input id="site-search" type="search" placeholder="Try almonds, dates, gifting…" autocomplete="off" /><button class="search-close" aria-label="Close search">×</button></div>
+        <p class="search-hint">Search our collection by name or ingredient.</p>
+      </div>
+    </div>
+    <div class="search-backdrop"></div>
+
+    <aside class="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+      <div class="drawer-header"><div><p class="eyebrow"><span class="eyebrow-rule"></span> A little goodness</p><h2 id="cart-title">Your bag <span class="drawer-count">(0)</span></h2></div><button class="drawer-close" aria-label="Close shopping bag">×</button></div>
+      <div class="cart-items"></div>
+      <div class="cart-empty"><span class="empty-star">✳</span><p>Your bag is taking a little breather.</p><a href="#products" class="text-link cart-continue">Find something lovely <span aria-hidden="true">→</span></a></div>
+      <div class="cart-footer"><p class="cart-total-row"><span>Subtotal</span><strong><span class="cart-total">₹0</span></strong></p><p class="checkout-note">Checkout isn’t connected yet. Orders and payment need a secure store integration.</p><button class="checkout-button" disabled>Checkout unavailable</button></div>
+    </aside>
+    <div class="drawer-backdrop"></div>
+    <div class="toast-message" role="status" aria-live="polite"></div>
+  </body>
+</html>
